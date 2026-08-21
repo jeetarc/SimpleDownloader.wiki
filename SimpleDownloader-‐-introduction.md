@@ -38,13 +38,13 @@ SimpleDownloader tries to handle **all of that out of the box** with a very simp
 - You need to download into user-picked folders (SAF)
 - You want MediaStore support without extra code
 - You want legacy file-system paths
-- You want retch built-in notification with action buttons, thumbnails (built-in).
+- You want rech built-in notification with action buttons, thumbnails (built-in).
 - You want built-in background running with foreground. Don't need manage lifestyle yourself.
 - You want reliability for unstable networks.
 - You want automatic file name, MIME type resolution.
-- Built-in Subfolder support
-- Built-in file overwrite support
-- Automatic file name and MIME type resolution
+- You want built-in Subfolder support
+- You want built-in file overwrite support
+- You want automatic file name and MIME type resolution
 - Progress, speed, ETA, status, and lifecycle callbacks
 - RetryPolicy, timeouts, headers, cookies, checksums.
 - You want a modern, clean API
@@ -55,3 +55,7 @@ SimpleDownloader tries to handle **all of that out of the box** with a very simp
 
 SimpleDownloader is not trying to reinvent the wheel.  
 It is trying to make the **storage + modern Android side** of downloading much less painful — something many older libraries still struggle with.
+
+**How to use:**
+visit below link to learn full implementation
+https://github.com/jeetarc/SimpleDownloader/blob/main/README.md
