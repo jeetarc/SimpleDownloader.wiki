@@ -1,9 +1,7 @@
-SimpleDownloader - an Android downloader manager library designed to simplify complex file downloading behind a simple API
-
 There are already many open-source Android download libraries available.
 So why does **SimpleDownloader** exist?
 
-### Main Point of SimpleDownloader
+## Main Point of SimpleDownloader
 
 It is designed specifically for **modern Android (API 21–35)** with a strong focus on the things that became painful after Scoped Storage:
 
@@ -19,7 +17,7 @@ It is designed specifically for **modern Android (API 21–35)** with a strong f
 | Auto concurrency                     | Fixed number                  | Adaptive                                  |
 | Simple fluent API                    | Mixed                         | Very clean                                |
 
-### The real problem it solves
+## The real problem it solves
 
 Most popular download libraries were created **before** Android 10/11 Scoped Storage became mandatory.  
 They still work, but you often have to write a lot of extra code yourself for:
@@ -29,11 +27,12 @@ They still work, but you often have to write a lot of extra code yourself for:
 - Handling unique filenames correctly
 - Proper overwrite behavior
 - Restoring downloads after process death
-- Clean notifications + foreground service
+- Clean notifications + foreground service built-in
+- unstable networks handling
 
 SimpleDownloader tries to handle **all of that out of the box** with a very simple API.
 
-### When you should consider it
+## When you should consider it
 
 - You need to download into user-picked folders (SAF)
 - You want MediaStore support without extra code
@@ -51,11 +50,10 @@ SimpleDownloader tries to handle **all of that out of the box** with a very simp
 - You care about proper persistence and restore
 - You don’t want to fight with storage permissions and MIME types
 
-**Bottom line:**
+SimpleDownloader is trying to make the **storage + modern Android side** of downloading much less painful, something many older libraries still struggle with.
 
-SimpleDownloader is not trying to reinvent the wheel.  
-It is trying to make the **storage + modern Android side** of downloading much less painful — something many older libraries still struggle with.
+## How to use
 
-**How to use:**
-visit below link to learn full implementation
+visit below link to learn full implementation:
+
 https://github.com/jeetarc/SimpleDownloader/blob/main/README.md
