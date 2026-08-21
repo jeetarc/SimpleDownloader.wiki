@@ -3,7 +3,7 @@ So why does **SimpleDownloader** exist?
 
 ## Main Point of SimpleDownloader
 
-It is designed specifically for **modern Android (API 21–35)** with a strong focus on the things that became painful after Scoped Storage:
+It is designed specifically for **modern Android** with a strong focus on the things that became painful after Scoped Storage:
 
 | Feature                              | Most older libraries          | SimpleDownloader                          |
 |--------------------------------------|-------------------------------|-------------------------------------------|
